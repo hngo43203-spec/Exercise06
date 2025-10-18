@@ -1,0 +1,19 @@
+# ninja log v6
+3	205	7824154659312161	exercise06_autogen/timestamp	9b250c2c6c4d040f
+3	205	7824154659312161	exercise06_autogen/mocs_compilation.cpp	9b250c2c6c4d040f
+3	205	7824154659312161	D:/github/exercise06/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/exercise06_autogen/timestamp	9b250c2c6c4d040f
+3	205	7824154659312161	D:/github/exercise06/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/exercise06_autogen/mocs_compilation.cpp	9b250c2c6c4d040f
+209	298	7824154659984693	CMakeFiles/exercise06.dir/exercise06_autogen/mocs_compilation.cpp.obj	b2baef815ba57cdd
+213	302	7824154660031867	CMakeFiles/exercise06.dir/main.cpp.obj	a02dac4d3c09123f
+230	680	7824154660198652	CMakeFiles/exercise06.dir/ProductionWorker.cpp.obj	9c450e366c0846e4
+225	687	7824154660148819	CMakeFiles/exercise06.dir/ProbationerStaff.cpp.obj	a90c204319bc9609
+221	692	7824154660098635	CMakeFiles/exercise06.dir/AdministrativeStaff.cpp.obj	c4c67832b5f64fa7
+217	720	7824154660062376	CMakeFiles/exercise06.dir/Employee.cpp.obj	d0ad16d6e44a527d
+720	862	7824154665097610	exercise06.exe	87d4474038f96543
+30	164	7824155243794047	exercise06_autogen/timestamp	9b250c2c6c4d040f
+30	164	7824155243794047	exercise06_autogen/mocs_compilation.cpp	9b250c2c6c4d040f
+30	164	7824155243794047	D:/github/exercise06/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/exercise06_autogen/timestamp	9b250c2c6c4d040f
+30	164	7824155243794047	D:/github/exercise06/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/exercise06_autogen/mocs_compilation.cpp	9b250c2c6c4d040f
+165	561	7824155245144143	CMakeFiles/exercise06.dir/AdministrativeStaff.cpp.obj	c4c67832b5f64fa7
+170	575	7824155245198883	CMakeFiles/exercise06.dir/ProbationerStaff.cpp.obj	a90c204319bc9609
+575	675	7824155249242441	exercise06.exe	87d4474038f96543
